@@ -57,7 +57,7 @@ GPIO 6–11 are wired to the module's flash chip. Never use them.
 - **Buttons are pull-down.** Pressed = HIGH. Never set `INPUT_PULLUP` on a button pin.
   The encoder's push switch is the exception: it goes to GND and uses `INPUT_PULLUP`.
 - **Strapping pins 0, 2, 5, 12, 15:** nothing may hold these high or low at power-up, or the board
-  won't boot or upload. GPIO 12 is why the old PCB's encoder had to be unplugged to upload.
+  won't boot or upload.
 - **Pins 34–39 are input only** and have no internal pull-ups.
 - **The LED is common anode:** a pin at 0 V turns its colour on, so the firmware writes `255 - level`.
 - **Everything runs on 3.3 V.** No ESP32 pin is 5 V-tolerant.
