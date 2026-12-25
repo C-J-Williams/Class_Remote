@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+# Your own Wi-Fi password: never upload it
+include/secrets*.h
+!include/secrets.example.h
