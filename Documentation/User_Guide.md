@@ -20,7 +20,7 @@ The screens turn off by themselves to save the battery: after 3 minutes on a rem
 | **Scores** | Points for the class. |
 | **Groups** | Deals the class into colour groups, up to 8. |
 | **Picker** | Picks a random student or group. Everyone gets a turn before anyone is picked twice. |
-| **Dice** | One to three dice, 0–9, 1–10, D20 and D100. |
+| **Dice** | One to three dice with numbers 1-6, 0–9, 1–10, D20 and D100. |
 | **Names** | Edit your class lists from a phone or laptop. |
 | **Settings** | **No flashing:** keeps lights and screens steady. Turn it on if a student is sensitive to flashing. |
 
